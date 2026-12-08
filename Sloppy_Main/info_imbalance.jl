@@ -175,7 +175,7 @@ end
 
 t_fit = range(0, 4, length=20)
 t_pred1 = range(4, 8, length=20)
-t_pred2 = range(0, 50, length=40)
+t_pred2 = range(8, 50, length=40)
 
 Δ =  run_info_imb(t_fit, t_pred1, t_pred2)
 
